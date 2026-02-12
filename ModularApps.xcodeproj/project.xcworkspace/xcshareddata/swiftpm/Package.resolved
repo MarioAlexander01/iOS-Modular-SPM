@@ -1,0 +1,15 @@
+{
+  "originHash" : "bd46e1d3444036f31f0c71cdad569177dca4da0802e19bc11c47e4c5a6f9879d",
+  "pins" : [
+    {
+      "identity" : "alamofire",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Alamofire/Alamofire.git",
+      "state" : {
+        "revision" : "3f99050e75bbc6fe71fc323adabb039756680016",
+        "version" : "5.11.1"
+      }
+    }
+  ],
+  "version" : 3
+}
